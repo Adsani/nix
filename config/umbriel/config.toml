@@ -13,7 +13,7 @@
 # Optional split configuration
 # https://docs.noctalia.dev/umbriel/configuration/#include
 [include]
-files = ["./binds.toml"]
+files = ["./binds.toml", "./rules.toml"]
 
 [include.optional]
 files = ["cursor.toml"]
@@ -196,7 +196,7 @@ client_maximize = "column"
 # drop_zones = false # Disable edge and corner drop zones when dragging in the stacking layout.
 
 [layout.scrolling]
-default_extent_fraction = 0.5
+default_extent_fraction = 0.75
 # Center the window picked in the overview, as column-center would.
 # center_on_overview_select = true
 

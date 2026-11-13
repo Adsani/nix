@@ -1,0 +1,4 @@
+[[window_rule]]
+match.app_id="^Kitty Scratchpad$"
+default_scratchpad = "default"
+

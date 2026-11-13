@@ -6,6 +6,7 @@
 
 # Applications and session
 "Mod+T" = { action = "spawn kitty", repeat = false }
+"Mod+Alt+T" = { action = "spawn kitty --class \"Kitty Scratchpad\""}
 "Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Alt+Delete" = "session-quit"
@@ -22,6 +23,8 @@
 "XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
 "XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
 "XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+# Troll
+# "XF86WakeUp" = {action = "spawn mpv /home/adsani/Downloads/Rick.mp4" }
 
 # Focus and movement
 "Mod+Left" = "window-focus-left"
