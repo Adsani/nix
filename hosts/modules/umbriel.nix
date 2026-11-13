@@ -25,6 +25,23 @@
       name = "Bibata-Modern-Ice";
     };
   };
+  environment.systemPackages = with pkgs; [
+    # Screen toolkit plugin
+    slurp
+    hyprpicker
+    tesseract
+    imagemagick
+    zbar
+    qrencode
+    jq
+    ffmpeg-full
+    translate-shell
+
+    # Wallpaper depth
+    python314Packages.numpy
+    python314Packages.pillow
+    onnxruntime
+  ];
 
   services.libinput.enable = true;
   services.printing.enable = true;

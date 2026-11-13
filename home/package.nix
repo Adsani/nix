@@ -43,5 +43,6 @@
     # firefox.enable = true;
     mangohud.enable = true;
     uv.enable = true;
+    mpv.enable = true;
   };
 }
