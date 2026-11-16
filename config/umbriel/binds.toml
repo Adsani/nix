@@ -11,6 +11,7 @@
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Alt+Delete" = "session-quit"
 "Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+E" = { action = "spawn kitty -T superfile --class superfile -e superfile"} # Using class and Title name so it's easier to add Window rule
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.

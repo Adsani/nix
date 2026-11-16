@@ -1,4 +1,9 @@
 [[window_rule]]
-match.app_id="^Kitty Scratchpad$"
+match.app_id = "^Kitty Scratchpad$"
 default_scratchpad = "default"
+
+[[window_rule]]
+match.app_id = "^superfile$"
+default_floating = true
+default_floating_size_px = { width = 1206, height = 765} # Comfortable layout for File manager
 
