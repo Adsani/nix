@@ -15,8 +15,10 @@
       enable = true;
       libraries = with pkgs; [ stdenv.cc.cc glibc ];
     };
-    captive-browser.enable = true;
-    captive-browser.interface = "wlp9s0";
+    captive-browser = {
+      enable = true;
+      interface = "wlp9s0";
+    };
     appimage = {
       enable = true;
       binfmt = true;
@@ -30,5 +32,6 @@
     vim
     wget
     unzip
+    nixd
   ];
 }
