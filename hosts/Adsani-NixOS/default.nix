@@ -10,7 +10,7 @@
     ../modules/audio.nix
     ../modules/graphics-intel.nix
     ../modules/bluetooth.nix
-    ../modules/fingerprint.nix
+    ../modules/security.nix
     ../modules/virtualisation.nix
     ../modules/fonts.nix
     ../modules/users.nix
