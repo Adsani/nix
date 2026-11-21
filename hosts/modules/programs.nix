@@ -10,6 +10,7 @@
       enable = true;
       ui.enable = true;
     };
+    gamescope.enable = true;
     # needed for LazyVim/Mason binaries
     nix-ld = {
       enable = true;

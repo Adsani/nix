@@ -32,12 +32,17 @@ in
     stateVersion = "26.05";
     packages = with pkgs; [
       fish # Since I use symlink, I only need the binary
-      neovim
     ];
   };
-  # Home Manager
+  # KDE Connect
   services = {
     kdeconnect.enable = true;
+  };
+
+  # Theming
+  dconf.settings = {
+    "org/gnome/desktop/default-applications/terminal".exec = "kitty";
+    "org/gnome/desktop/interface".icon-theme = "papirus";
   };
 
   # All Regular config in ./config to symlink to ~/.config

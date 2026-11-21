@@ -1,4 +1,3 @@
-
 { inputs, pkgs, ... }:
 
 {
@@ -7,11 +6,22 @@
     inputs.umbriel.nixosModules.default
   ];
 
-  programs.umbriel.enable = true; 
+  programs = {
+    umbriel.enable = true;
+    noctalia.enable = true;
+    dconf.enable = true;
+  };
 
-  programs.noctalia = {
+  xdg.portal = {
     enable = true;
-    recommendedServices.enable = true;
+    extraPortals = with pkgs; [
+      xdg-desktop-portal-gnome # Since I use Nautilus as GUI File manager, might as well use the portal
+      xdg-desktop-portal-gtk
+    ];
+    config.umbriel = {
+      default = [ "umbriel" "gtk" ];
+      "org.freedesktop.impl.portal.FileChooser" = [ "gnome" ];
+      };
   };
 
   services.displayManager.noctalia-greeter = {
@@ -25,6 +35,12 @@
       name = "Bibata-Modern-Ice";
     };
   };
+  services = {
+    libinput.enable = true;
+    printing.enable = true;
+    gnome.gnome-keyring.enable = true;
+  };
+
   environment.systemPackages = with pkgs; [
     # Screen toolkit plugin
     slurp
@@ -41,10 +57,18 @@
     python314Packages.numpy
     python314Packages.pillow
     onnxruntime
-  ];
 
-  services.libinput.enable = true;
-  services.printing.enable = true;
+    # XDG-desktop-portal-gnome
+    nautilus
+
+    # libadwaita design app
+    loupe
+    papers
+    file-roller
+    baobab
+    papirus-icon-theme
+    adwaita-icon-theme
+  ];
 
   # Binary caches so Noctalia/Umbriel don't compile locally
   nix.settings = {

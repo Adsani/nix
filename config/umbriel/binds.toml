@@ -1,8 +1,17 @@
 [keybinds]
 "Mod+Page_Up" = "workspace-previous"
 "Mod+Page_Down" = "workspace-next"
-"Mod+Y" = {action = "spawn noctalia msg panel-toggle ishan0121/wallpaper-deck:picker"}
-"Mod+X" = {action = "spawn noctalia msg panel-toggle session"}
+"Mod+Y" = { action = "spawn noctalia msg panel-toggle ishan0121/wallpaper-deck:picker" }
+"Mod+X" = { action = "spawn noctalia msg panel-toggle session" }
+
+# Niri muscle memmory
+"Mod+I" = "workspace-previous"
+"Mod+U" = "workspace-next"
+
+# Screenshot
+"Print" = { action = "spawn noctalia msg screenshot-fullscreen" }
+"Ctrl+Print" = { action = "spawn noctalia msg screenshot-region" }
+"Alt+Print" = { action = "spawn noctalia msg screenshot-window" }
 
 # Applications and session
 "Mod+T" = { action = "spawn kitty", repeat = false }
@@ -97,4 +106,3 @@
 "Mod+Alt+Space" = "scratchpad-toggle"
 "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
 "Mod+Tab" = "scratchpad-focus-next"
-
