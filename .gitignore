@@ -3,3 +3,5 @@
 /config/niri/dms/colors.kdl
 /config/niri/dms/binds-next.kdl
 *.bak*
+# Material osc updater check, no need to track it
+/config/mpv/script-opts/material-osc-updater

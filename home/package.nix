@@ -36,7 +36,8 @@
     # })
     vesktop
     python3
-    zenity
+    # zenity
+    zed-editor
   ];
   # programs.kdeconnect.enable = true;
   programs = {

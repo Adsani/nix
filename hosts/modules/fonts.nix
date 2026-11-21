@@ -3,6 +3,7 @@
 {
   fonts = {
     packages = with pkgs; [
+      inter
       nerd-fonts.jetbrains-mono
       noto-fonts
       noto-fonts-cjk-sans
@@ -22,9 +23,9 @@
         lcdfilter = "none";
       };
       defaultFonts = {
-        sansSerif = [ "Noto Sans" ];
+        sansSerif = [ "Inter" "Noto Sans" ];
         serif = [ "Noto Serif" ];
-        monospace = [ "Noto Sans Mono" ]; # consider "JetBrainsMono Nerd Font" since you install it
+        monospace = [ "JetBrains Mono" ]; # consider "JetBrainsMono Nerd Font" since you install it
         emoji = [ "Noto Color Emoji" ];
       };
     };
