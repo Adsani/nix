@@ -24,6 +24,7 @@ in
 {
   imports = [
     ./package.nix
+    ./desktop/dms.nix
   ];
 
   home = {

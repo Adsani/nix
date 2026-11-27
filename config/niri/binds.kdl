@@ -3,7 +3,7 @@ binds {
   // Mod+Shift+Slash { show-hotkey-overlay; }
   Mod+T hotkey-overlay-title="Open a Terminal" { spawn "kitty"; }
   Mod+Shift+E { spawn "nautilus"; }
-  Mod+E { spawn-sh "kitty --class yazi -e yazi";}
+  Mod+E { spawn-sh "kitty --class superfile -e superfile";}
 
   // Focus window
   Mod+Left  { focus-column-left; }

@@ -77,7 +77,7 @@ gestures {
   }
 }
 // spawn-at-startup "dms" "run" // I switch it to systemd service to see if it fix missing tray icon during startup
-prefer-no-csd
+// prefer-no-csd
 
 hotkey-overlay {
     skip-at-startup
@@ -103,7 +103,7 @@ include "dms/layout.kdl"
 include "dms/binds.kdl"
 include "dms/windowrules.kdl"
 include "dms/outputs.kdl"
-include "animations.kdl"
+// include "animations.kdl"
 include "dms/input.kdl"
 
 // Managed by the Noctalia cursor plugin - edits here are overwritten.
