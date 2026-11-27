@@ -16,6 +16,7 @@
     ../modules/users.nix
     ../modules/programs.nix
     ../modules/nix.nix
+    ../modules/gaming.nix
   ];
 
   time.timeZone = "Asia/Jakarta";
@@ -29,7 +30,6 @@
   };
 
   services.openssh.enable = true;
-  services.flatpak.enable = true;
 
   # Do not change after install.
   system.stateVersion = "26.05";

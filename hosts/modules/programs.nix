@@ -3,14 +3,6 @@
 {
   programs = {
     fish.enable = true; # must be system-level so it lands in /etc/shells
-    steam.enable = true;
-    steam.protontricks.enable = true;
-
-    gpu-screen-recorder = {
-      enable = true;
-      ui.enable = true;
-    };
-    gamescope.enable = true;
     # needed for LazyVim/Mason binaries
     nix-ld = {
       enable = true;
@@ -18,14 +10,16 @@
     };
     captive-browser = {
       enable = true;
-      interface = "wlp9s0";
+      interface = "wlp9s0"; # Change your own based on the output of `ip a` command
     };
     appimage = {
       enable = true;
       binfmt = true;
     };
   };
+  # For app such as steam
   nixpkgs.config.allowUnfree = true;
+  services.flatpak.enable = true;
 
   # Minimal system set; everything else lives in home.nix
   environment.systemPackages = with pkgs; [

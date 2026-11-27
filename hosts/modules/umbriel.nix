@@ -2,20 +2,23 @@
 
 {
   imports = [
-    inputs.noctalia.nixosModules.default
     inputs.umbriel.nixosModules.default
+    ./gtk.nix
   ];
 
   programs = {
     umbriel.enable = true;
-    noctalia.enable = true;
     dconf.enable = true;
+    noctalia = {
+      enable = true;
+      recommendedServices = true;
+    };
   };
 
   xdg.portal = {
     enable = true;
     extraPortals = with pkgs; [
-      xdg-desktop-portal-gnome # Since I use Nautilus as GUI File manager, might as well use the portal
+      xdg-desktop-portal-gnome # Since I use Nautilus as GUI File manager, might as well use one for the portal
       xdg-desktop-portal-gtk
     ];
     config.umbriel = {
@@ -24,50 +27,27 @@
       };
   };
 
-  services.displayManager.noctalia-greeter = {
-    enable = true;
-    settings = {
-      cursor.size = 24;
-      keyboard.layout = "us";
-    };
-    cursorTheme = {
-      package = pkgs.bibata-cursors;
-      name = "Bibata-Modern-Ice";
-    };
-  };
   services = {
+    displayManager.noctalia-greeter = {
+      enable = true;
+      settings = {
+        cursor.size = 24;
+        keyboard.layout = "us";
+      };
+      cursorTheme = {
+        package = pkgs.bibata-cursors;
+        name = "Bibata-Modern-Ice";
+      };
+    };
     libinput.enable = true;
     printing.enable = true;
     gnome.gnome-keyring.enable = true;
+    upower.enable = true; # Required since battery icons sometimes missing
   };
 
   environment.systemPackages = with pkgs; [
-    # Screen toolkit plugin
-    slurp
-    hyprpicker
-    tesseract
-    imagemagick
-    zbar
-    qrencode
-    jq
-    ffmpeg-full
-    translate-shell
-
-    # Wallpaper depth
-    python314Packages.numpy
-    python314Packages.pillow
-    onnxruntime
-
     # XDG-desktop-portal-gnome
     nautilus
-
-    # libadwaita design app
-    loupe
-    papers
-    file-roller
-    baobab
-    papirus-icon-theme
-    adwaita-icon-theme
   ];
 
   # Binary caches so Noctalia/Umbriel don't compile locally
