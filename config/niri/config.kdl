@@ -38,7 +38,7 @@ layout {
     // Set gaps around windows in logical pixels.
     gaps 16
     always-center-single-column
-    center-focused-column "never"
+    center-focused-column "always"
     preset-column-widths {
         proportion 0.33333 // 0.33333
         proportion 0.5
