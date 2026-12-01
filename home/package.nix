@@ -31,6 +31,7 @@
 
     kitty
     goverlay
+    mangojuice
     # (discord.override {
     #   withVencord = true;
     # })

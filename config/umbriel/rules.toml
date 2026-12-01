@@ -11,3 +11,22 @@ default_floating_size_px = { width = 1206, height = 765} # Comfortable layout fo
 match.app_id = "^org.gnome.Nautilus$"
 default_floating = true
 default_floating_size_px = { width = 1206, height = 765} # Comfortable layout for File manager
+
+[[layer_rule]]
+match.namespace = "^dms:bar$"
+blur = true
+blur_ignore_alpha = 0.3
+blur_popups = true
+
+[[layer_rule]]
+match.namespace = [
+  "^dms:(dock|tooltip|toast|notification-popup|osd|slideout|tray-menu-window)$",
+  "^dms:(control-center|dash|battery|vpn|app-launcher|popout|notification-center-popout|process-list-popout)$",
+  "^dms:(spotlight|clipboard|settings|color-picker|polkit|power-menu|notification-center-modal|process-list-modal|network-info|network-info-wired|wifi-password|bluetooth-pairing|confirm-modal|file-browser|modal)$",
+  "^dms:plugins:",
+  "^dock-context-menu$",
+]
+blur = true
+blur_ignore_alpha = 0.3
+blur_optimized = false
+blur_popups = true

@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
   programs = {
@@ -9,14 +9,6 @@
       libraries = with pkgs; [
         stdenv.cc.cc
         glibc
-        # ytm-rs library
-        webkitgtk_4_1
-        gtk3
-        libsoup_3
-        openssl
-        alsa-lib
-        dbus
-        libayatana-appindicator
       ];
     };
     captive-browser = {
@@ -26,6 +18,22 @@
     appimage = {
       enable = true;
       binfmt = true;
+      package = pkgs.appimage-run.override {
+        #ytm-rs required this to launch the appimage
+        extraPkgs = pkgs: with pkgs; [
+          stdenv.cc.cc.lib
+          webkitgtk_4_1
+          gtk3
+          cairo
+          gdk-pixbuf
+          libsoup_3
+          glib-networking
+          openssl
+          alsa-lib
+          dbus
+          libayatana-appindicator
+        ];
+      };
     };
   };
   # For app such as steam

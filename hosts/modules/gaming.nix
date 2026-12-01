@@ -13,7 +13,10 @@
       enable = true;
       ui.enable = true;
     };
-    gamescope.enable = true;
+    gamescope = {
+      enable = true;
+      capSysNice = true;
+    };
     gamemode = {
       enable = true;
       settings = {

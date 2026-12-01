@@ -8,6 +8,6 @@
       dockerCompat = true;
     };
     # VirtualBox and libvirt/KVM can conflict; keep only one if you can.
-    virtualbox.host.enable = true;
+    # virtualbox.host.enable = true;
   };
 }
