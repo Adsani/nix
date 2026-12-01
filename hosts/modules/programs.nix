@@ -6,7 +6,18 @@
     # needed for LazyVim/Mason binaries
     nix-ld = {
       enable = true;
-      libraries = with pkgs; [ stdenv.cc.cc glibc ];
+      libraries = with pkgs; [
+        stdenv.cc.cc
+        glibc
+        # ytm-rs library
+        webkitgtk_4_1
+        gtk3
+        libsoup_3
+        openssl
+        alsa-lib
+        dbus
+        libayatana-appindicator
+      ];
     };
     captive-browser = {
       enable = true;
