@@ -1,7 +1,7 @@
-{ inputs, ... }:
+{ inputs, pkgs, config, ... }:
 {
   imports = [
-    inputs.dms.homeModules.dank-material-shell
+    inputs.dux-shell.homeModules.dank-material-shell
     inputs.dfiles.homeModules.dux-files
   ];
   programs = {
@@ -24,11 +24,13 @@
         enable = true;
         restartIfChanged = true;
       };
-      enableSystemMonitoring = true;
-      enableVPN = true;
-      enableDynamicTheming = true;
-      enableAudioWavelength = true;
-      enableCalendarEvents = true;
     };
   };
+  home.packages = with pkgs; [ dux-gop ]; # I didn't add dux-calendar here since I use the flatpak version
+  # Symlink the options from Dux settings
+  # Compared to write it declaratively,
+  # A change from the settings gui wouldn't result a "read only" error
+  # Plus it also version control it as well
+  # basically a built in nix version of stow
+  xdg.configFile.dms.source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nix/config/dms";
 }

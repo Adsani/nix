@@ -11,7 +11,7 @@
     umbriel.url = "github:noctalia-dev/umbriel";
 
     # Dux suite git setup
-    dms = {
+    dux-shell = {
       url = "github:duxlabs-dev/dux-shell";
       inputs.nixpkgs.follows = "nixpkgs";
     };
@@ -21,9 +21,15 @@
     };
   };
 
-  outputs = inputs@{ self, nixpkgs, home-manager, ... }: {
-    nixosConfigurations.Adsani-NixOS = nixpkgs.lib.nixosSystem {
-      system = "x86_64-linux";
+  outputs = inputs@{ self, nixpkgs, home-manager, ... }:
+
+  let
+    settings = import ./settings.nix;
+  in
+
+  {
+    nixosConfigurations.${settings.hostname} = nixpkgs.lib.nixosSystem {
+      system = settings.system;
       modules = [
         ./hosts/Adsani-NixOS
         home-manager.nixosModules.home-manager {
@@ -31,22 +37,24 @@
             extraSpecialArgs = { inherit inputs; };
             useGlobalPkgs = true;
             useUserPackages = true;
-            users.adsani = import ./home/nixos.nix;
+            users.${settings.username} = import ./home/nixos.nix;
             backupFileExtension = "backup";
           };
         }
       ];
       specialArgs = {
         inherit inputs;
+        inherit settings;
       };
     };
 
     homeConfigurations."adsani@Adsani-Fedora" = home-manager.lib.homeManagerConfiguration {
       pkgs = import nixpkgs {
-        system = "x86_64-linux";
+        system = settings.system;
       };
       extraSpecialArgs = {
         inherit inputs;
+        inherit settings;
       };
       modules = [
         ./home/fedora.nix
