@@ -2,7 +2,7 @@
 
 {
   imports = [
-    inputs.dux-shell.homeModules.dank-material-shell
+    inputs.dux-shell.homeModule.dank-material-shell
     inputs.dfiles.homeModules.dux-files
   ];
   programs = {
@@ -27,7 +27,7 @@
       };
     };
   };
-  home.packages = with pkgs; [ dux-gop ]; # I didn't add dux-calendar here since I use the flatpak version
+  home.packages = with pkgs; [ dux-gop ];
   # Symlink the options from Dux settings
   # Compared to write it declaratively,
   # A change from the settings gui wouldn't result a "read only" error

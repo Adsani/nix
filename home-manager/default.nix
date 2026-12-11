@@ -30,6 +30,7 @@ in
     ./modules/shell/eza.nix
     ./modules/shell/git.nix
     ./modules/shell/starship.nix
+    ./modules/shell/zoxide.nix
   ];
 
   home = {

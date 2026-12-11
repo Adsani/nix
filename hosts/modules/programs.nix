@@ -35,6 +35,7 @@
         ];
       };
     };
+    nano.enable = false;
   };
   # For app such as steam
   nixpkgs.config.allowUnfree = true;

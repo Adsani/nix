@@ -34,10 +34,10 @@
         ./hosts/Adsani-NixOS
         home-manager.nixosModules.home-manager {
           home-manager = {
-            extraSpecialArgs = { inherit inputs; };
+            extraSpecialArgs = { inherit inputs settings; };
             useGlobalPkgs = true;
             useUserPackages = true;
-            users.${settings.username} = import ./home/nixos.nix;
+            users.${settings.username} = import ./home-manager;
             backupFileExtension = "backup";
           };
         }

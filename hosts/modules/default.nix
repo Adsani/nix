@@ -6,7 +6,7 @@
 
     ../modules/boot.nix
     ../modules/networking.nix
-    ../modules/desktop.nix
+    ./desktop
     ../modules/audio.nix
     ../modules/graphics-intel.nix
     ../modules/bluetooth.nix

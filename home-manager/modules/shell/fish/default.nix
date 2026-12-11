@@ -4,10 +4,11 @@
   imports = [
     ./alias.nix
     ./abbreviations.nix
+    ./variables.nix
   ];
   programs.fish = {
     enable = true;
-    functions.fish_greetings = ""; # Remove the "welcome to fish" yada yada
+    functions.fish_greeting = ""; # Remove the "welcome to fish" yada yada
     interactiveShellInit = ''
       # Greeting only in a real terminal, and not inside Zed
       # fastfetch using raw format to show gif will make Zed crash
