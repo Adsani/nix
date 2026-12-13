@@ -10,7 +10,6 @@
     # CLI Apps
     fd
     fzf
-    fastfetch
     bat
     ripgrep
     tldr
@@ -22,7 +21,6 @@
     nil
     nixpkgs-fmt
 
-    kitty
     goverlay
     mangojuice
     vesktop

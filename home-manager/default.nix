@@ -5,8 +5,6 @@ let
   dotfiles = "${config.home.homeDirectory}/${settings.configPath}/config";
   createSymlink = path: config.lib.file.mkOutOfStoreSymlink path;
   configs = {
-    fastfetch = "fastfetch";
-    kitty = "kitty";
     lazygit = "lazygit";
     mpv = "mpv";
     nvim = "neovim";
