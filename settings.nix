@@ -6,7 +6,7 @@
   gitName = "yourgitname";
   gitEmail = "yourgit@email.com";
 
-  locale = "en_us.UTF-8";
+  locale = "en_US.UTF-8";
   keyboardLayout = "us";
   timeZone = "Asia/Jakarta";
 

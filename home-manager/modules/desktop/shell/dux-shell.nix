@@ -1,4 +1,4 @@
-{ inputs, pkgs, config, settings, ... }:
+{ inputs, pkgs, createSymlink, ... }:
 
 {
   imports = [
@@ -34,5 +34,5 @@
   # Plus it also version control it as well
   # basically a built in nix version of stow
   xdg.configFile.dms.source =
-    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/${settings.configPath}/config/dms";
+    createSymlink "config/dms";
 }

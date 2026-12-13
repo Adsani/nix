@@ -1,8 +1,9 @@
 # Same reason as niri.nix
-{ config, settings, ... }:
+{ createSymlink, ... }:
 
+let
+  dotsPath = "home-manager/desktop/wm/umbriel/config";
+in
 {
-  xdg.configFiles.umbriel.source =
-    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/${settings.configPath}
-    /home-manager/desktop/wm/umbriel/config";
+  xdg.configFiles.umbriel.source = createSymlink "${dotsPath}";
 }

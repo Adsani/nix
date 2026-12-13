@@ -5,18 +5,19 @@ let
   dotfiles = "${config.home.homeDirectory}/${settings.configPath}/config";
   createSymlink = path: config.lib.file.mkOutOfStoreSymlink path;
   configs = {
-    btop = "btop";
     fastfetch = "fastfetch";
     kitty = "kitty";
     lazygit = "lazygit";
     mpv = "mpv";
     nvim = "neovim";
     superfile = "superfile";
-    umbriel = "umbriel";
   };
 in
 
 {
+  # Create an arguments for cleaner symlink
+  _module.args.createSymlink = relPath:
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/${settings.configPath}/${relPath}";
   imports = [
     ./modules/desktop
 
