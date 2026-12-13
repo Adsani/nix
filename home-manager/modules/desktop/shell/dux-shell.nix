@@ -1,8 +1,8 @@
-{ inputs, pkgs, config, ... }:
+{ inputs, pkgs, config, settings, ... }:
 
 {
   imports = [
-    inputs.dux-shell.homeModule.dank-material-shell
+    inputs.dux-shell.homeModules.dank-material-shell
     inputs.dfiles.homeModules.dux-files
   ];
   programs = {
@@ -33,5 +33,6 @@
   # A change from the settings gui wouldn't result a "read only" error
   # Plus it also version control it as well
   # basically a built in nix version of stow
-  xdg.configFile.dms.source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nix/config/dms";
+  xdg.configFile.dms.source =
+    config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/${settings.configPath}/config/dms";
 }

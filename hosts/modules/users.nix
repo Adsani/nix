@@ -1,7 +1,7 @@
-{ pkgs, ... }:
+{ settings, pkgs, ... }:
 
 {
-  users.users.adsani = {
+  users.users.${settings.username} = {
     isNormalUser = true;
     shell = pkgs.fish;
     extraGroups = [
@@ -10,7 +10,7 @@
       "video"
       "audio"
       "libvirtd"
-      "vboxusers" # the old "user-with-access-to-virtualbox" is not a real group
+      "vboxusers"
     ];
   };
 }

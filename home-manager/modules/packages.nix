@@ -4,15 +4,12 @@
   home.packages = with pkgs; [
     # TUI Apps
     neovim
-    lazygit
     superfile
     btop
 
     # CLI Apps
     fd
     fzf
-    # eza
-    zoxide
     fastfetch
     bat
     ripgrep
@@ -21,9 +18,6 @@
     tree
     rustup
 
-    # Icons Apps
-    papirus-icon-theme
-
     # Others
     nil
     nixpkgs-fmt
@@ -31,9 +25,6 @@
     kitty
     goverlay
     mangojuice
-    # (discord.override {
-    #   withVencord = true;
-    # })
     vesktop
     python3
     zed-editor

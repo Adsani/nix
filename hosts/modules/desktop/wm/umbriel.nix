@@ -1,18 +1,16 @@
+# Old config. May not working
+# Umbriel + Noctalia
 { inputs, pkgs, ... }:
 
 {
   imports = [
     inputs.umbriel.nixosModules.default
-    ./gtk.nix
+    ./noctalia.nix # NOTE: Dux shell doesn't fully support Umbriel, especially the greeter since there's no Umbriel in compositor.name
   ];
 
   programs = {
     umbriel.enable = true;
     dconf.enable = true;
-    noctalia = {
-      enable = true;
-      recommendedServices = true;
-    };
   };
 
   xdg.portal = {
@@ -28,21 +26,7 @@
   };
 
   services = {
-    displayManager.noctalia-greeter = {
-      enable = true;
-      settings = {
-        cursor.size = 24;
-        keyboard.layout = "us";
-      };
-      cursorTheme = {
-        package = pkgs.bibata-cursors;
-        name = "Bibata-Modern-Ice";
-      };
-    };
-    libinput.enable = true;
-    printing.enable = true;
     gnome.gnome-keyring.enable = true;
-    upower.enable = true; # Required since battery icons sometimes missing
   };
 
   environment.systemPackages = with pkgs; [
@@ -52,9 +36,8 @@
 
   # Binary caches so Noctalia/Umbriel don't compile locally
   nix.settings = {
-    extra-substituters = [ "https://noctalia.cachix.org" "https://umbriel.cachix.org" ];
+    extra-substituters = [ "https://umbriel.cachix.org" ];
     extra-trusted-public-keys = [
-      "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
       "umbriel.cachix.org-1:JfNq/2yg2S6D6z4Z2dVSZrZlDPQTKtexB6GAVLD98nw="
     ];
   };

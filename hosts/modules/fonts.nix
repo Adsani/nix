@@ -25,7 +25,7 @@
       defaultFonts = {
         sansSerif = [ "Inter" "Noto Sans" ];
         serif = [ "Noto Serif" ];
-        monospace = [ "JetBrains Mono" ]; # consider "JetBrainsMono Nerd Font" since you install it
+        monospace = [ "JetBrains Mono" ];
         emoji = [ "Noto Color Emoji" ];
       };
     };

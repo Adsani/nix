@@ -1,6 +1,6 @@
 # A system wide package for duxlabs projects
 # Other config is at home-manager modules
-{ config, ... }:
+{ settings, ... }:
 
 {
   # Dux calendar is currently only at nixpkgs and not on home-manager
@@ -16,7 +16,7 @@
     displayManager.dux-greeter = {
       enable = true;
       compositor.name = "niri"; # Only support niri, hyprland, sway, mangowc, miracle-wm, and labwc
-      configHome = "${config.home.homeDirectory}";
+      configHome = "/home/${settings.username}";
       logs = {
         save = true;
         path = "/tmp/dux-greeter.log";

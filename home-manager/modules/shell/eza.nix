@@ -10,5 +10,5 @@
     colors = "always";
     extraOptions = [ "--group-directories-first" "-1" ];
   };
-  xdg.configFile.eza.source = config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/nix/config/ls";
+  # No config file this time since it use my terminal theme anyway
 }

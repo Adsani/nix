@@ -1,4 +1,4 @@
-{ inputs, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   programs = {
@@ -35,7 +35,7 @@
         ];
       };
     };
-    nano.enable = false;
+    nano.enable = false; # I use neovim BTW
   };
   # For app such as steam
   nixpkgs.config.allowUnfree = true;
@@ -44,7 +44,7 @@
   # Minimal system set; everything else lives in home.nix
   environment.systemPackages = with pkgs; [
     git
-    vim
+    neovim
     wget
     unzip
     nixd

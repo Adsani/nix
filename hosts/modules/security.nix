@@ -9,4 +9,5 @@
       greetd.fprintAuth = true;
     };
   };
+  services.fprintd.enable = true;
 }

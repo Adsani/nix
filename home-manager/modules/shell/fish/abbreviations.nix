@@ -1,4 +1,4 @@
-{ ... }:
+{ settings, ... }:
 
 {
   programs.fish.shellAbbrs = {
@@ -9,8 +9,8 @@
     la = "ls -a";
     lsa = "ls -a";
     lla = "ls -la";
-    hms = "home-manager switch -b backup --flake ~/nix#adsani@Adsani-Fedora";
-    nrs = "sudo nixos-rebuild switch --flake ~/nix#Adsani-NixOS";
-    nixdate = "nix flake update --flake ~/nix && sudo nixos-rebuild switch --flake ~/nix#Adsani-NixOS";
+    hms = "home-manager switch -b backup --flake ~/${settings.configPath}#${settings.username}@${settings.hostname}";
+    nrs = "sudo nixos-rebuild switch --flake ~/${settings.configPath}#${settings.hostname}";
+    nixdate = "nix flake update --flake ~/${settings.configPath} && sudo nixos-rebuild switch --flake ~/${settings.configPath}#${settings.hostname}";
   };
 }

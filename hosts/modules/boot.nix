@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ settings, pkgs, ... }:
 
 {
   boot = {
@@ -15,7 +15,7 @@
         '';
         style = {
           wallpapers = [];
-          interface.branding = "Adsani's Thinkpad T14 G2i Boot Menu";
+          interface.branding = "${settings.username} Thinkpad T14 G2i Boot Menu"; # You can change limine branding here
         };
       };
       efi.canTouchEfiVariables = true;

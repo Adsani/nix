@@ -1,14 +1,14 @@
-{ pkgs, ... }:
+{ settings, pkgs, ... }:
 
 let
   kdeConnectPorts = [ { from = 1714; to = 1764; } ];
 in
 {
   networking = {
-    hostName = "Adsani-NixOS";
+    hostName = settings.hostname;
     networkmanager = {
       enable = true;
-      dns = "systemd-resolved"; 
+      dns = "systemd-resolved";
       plugins = with pkgs; [ networkmanager-openvpn ];
     };
 

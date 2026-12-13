@@ -2,18 +2,15 @@
 
 # Variables
 let
-  dotfiles = "${config.home.homeDirectory}/nix/config";
+  dotfiles = "${config.home.homeDirectory}/${settings.configPath}/config";
   createSymlink = path: config.lib.file.mkOutOfStoreSymlink path;
   configs = {
     btop = "btop";
     fastfetch = "fastfetch";
-    # fish = "fih";
     kitty = "kitty";
     lazygit = "lazygit";
-    # eza = "ls";
     mpv = "mpv";
     nvim = "neovim";
-    starship = "prompt";
     superfile = "superfile";
     umbriel = "umbriel";
   };
@@ -21,16 +18,16 @@ in
 
 {
   imports = [
-    ./modules/packages.nix
+    ./modules/desktop
 
-    ./modules/desktop/dux-shell.nix
-    ./modules/desktop/niri.nix
-
+    ./modules/shell/btop
     ./modules/shell/fish
+    ./modules/shell/starship
     ./modules/shell/eza.nix
     ./modules/shell/git.nix
-    ./modules/shell/starship.nix
     ./modules/shell/zoxide.nix
+
+    ./modules/packages.nix
   ];
 
   home = {
@@ -41,12 +38,6 @@ in
   # KDE Connect
   services = {
     kdeconnect.enable = true;
-  };
-
-  # Theming
-  dconf.settings = {
-    "org/gnome/desktop/default-applications/terminal".exec = "kitty";
-    "org/gnome/desktop/interface".icon-theme = "papirus";
   };
 
   # All Regular config in ./config to symlink to ~/.config
