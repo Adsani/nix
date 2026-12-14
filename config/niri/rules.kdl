@@ -51,6 +51,11 @@ layer-rule {
   place-within-backdrop true
 }
 
+layer-rule {
+  match namespace="^depthscape:"
+  place-within-backdrop true
+}
+
 window-rule {
   match app-id=r"org.kde.kdeconnect.daemon" // ID of presentation pointer overlay
   open-floating true

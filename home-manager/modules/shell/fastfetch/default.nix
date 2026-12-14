@@ -1,8 +1,8 @@
 { createSymlink, ... }:
 let
-  dotsPath = "/home-manager/modules/shell/fasfetch/config";
+  dotsPath = "home-manager/modules/shell/fastfetch/config";
 in
 {
   programs.fastfetch.enable = true;
-  xdg.configFiles.fastfetch.source = createSymlink "${dotsPath}";
+  xdg.configFile.fastfetch.source = createSymlink "${dotsPath}";
 }

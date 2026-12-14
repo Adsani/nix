@@ -17,10 +17,13 @@ in
   _module.args.createSymlink = relPath:
     config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/${settings.configPath}/${relPath}";
   imports = [
+    ./modules/apps/kitty
+    ./modules/apps/mpv
     ./modules/desktop
 
     ./modules/shell/btop
     ./modules/shell/fish
+    ./modules/shell/fastfetch
     ./modules/shell/starship
     ./modules/shell/eza.nix
     ./modules/shell/git.nix

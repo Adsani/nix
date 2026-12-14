@@ -21,5 +21,6 @@ binds {
     XF86MonBrightnessDown hotkey-overlay-title="Brightness Down (5%)" { spawn "dms" "ipc" "call" "brightness" "decrement" "5" ""; }
     XF86MonBrightnessUp hotkey-overlay-title="Brightness Up (5%)" { spawn "dms" "ipc" "call" "brightness" "increment" "5" ""; }
     Mod+B { spawn "flatpak" "run" "net.waterfox.waterfox"; }
+    Mod+Shift+E { spawn "dfiles"; }
     Mod+Z { spawn "zeditor"; }
 }

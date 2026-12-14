@@ -1,10 +1,10 @@
 # Your personal config
 {
-  username = "yourusername";
-  hostname = "yourhostname";
+  username = "adsani";
+  hostname = "Adsani-NixOS";
   system = "x86_64-linux";
-  gitName = "yourgitname";
-  gitEmail = "yourgit@email.com";
+  gitName = "Adsani";
+  gitEmail = "Asdani.ty@proton.me";
 
   locale = "en_US.UTF-8";
   keyboardLayout = "us";
