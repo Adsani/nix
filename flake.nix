@@ -19,6 +19,11 @@
       url = "github:duxlabs-dev/dux-files";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # This is the mpv config I use
+    material-osc = {
+      url = "github:brahmkshatriya/material-osc/";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs@{ self, nixpkgs, home-manager, ... }:
@@ -31,6 +36,14 @@
     nixosConfigurations.${settings.hostname} = nixpkgs.lib.nixosSystem {
       system = settings.system;
       modules = [
+        # Overlays for material-osc mpv
+        ({ ... }:
+          {
+            nixpkgs.overlays = [
+              inputs.material-osc.overlays.default
+            ];
+          }
+        )
         ./hosts/Adsani-NixOS
         home-manager.nixosModules.home-manager {
           home-manager = {

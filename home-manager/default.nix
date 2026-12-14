@@ -6,7 +6,6 @@ let
   createSymlink = path: config.lib.file.mkOutOfStoreSymlink path;
   configs = {
     lazygit = "lazygit";
-    mpv = "mpv";
     nvim = "neovim";
     superfile = "superfile";
   };

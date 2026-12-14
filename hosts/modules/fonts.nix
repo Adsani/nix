@@ -9,6 +9,7 @@
       noto-fonts-cjk-sans
       noto-fonts-cjk-serif
       noto-fonts-color-emoji
+      mpvScripts.material-osc
     ];
     fontconfig = {
       enable = true;

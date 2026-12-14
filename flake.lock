@@ -155,6 +155,26 @@
         "type": "github"
       }
     },
+    "material-osc": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796371990,
+        "narHash": "sha256-c/4pKdLMy6uUcxvwsCxAEM2sxktbEL0JrJES95YH+Ew=",
+        "owner": "brahmkshatriya",
+        "repo": "material-osc",
+        "rev": "12e26c3378e12dfb616f3934c8950cd507847c2b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "brahmkshatriya",
+        "repo": "material-osc",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1796541329,
@@ -187,6 +207,7 @@
         "dfiles": "dfiles",
         "dux-shell": "dux-shell",
         "home-manager": "home-manager",
+        "material-osc": "material-osc",
         "nixpkgs": "nixpkgs",
         "umbriel": "umbriel"
       }
