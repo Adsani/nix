@@ -2,7 +2,14 @@
 /config/kitty/dank*
 /config/niri/dms/colors.kdl
 /config/niri/dms/binds-next.kdl
-*.bak*
+home-manager/modules/desktop/wm/niri/config/dms/colors.kdl
+home-manager/modules/apps/kitty/config/dank-theme.conf
+home-manager/modules/apps/kitty/config/dank-tabs.conf
 # Material osc updater check, no need to track it
 /config/mpv/script-opts/material-osc-updater
+
+# Testing
 result
+
+# Backup file doesn't need to be tracked and must stay local
+*.bak*
