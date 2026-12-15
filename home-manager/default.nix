@@ -7,7 +7,6 @@ let
   configs = {
     lazygit = "lazygit";
     nvim = "neovim";
-    superfile = "superfile";
   };
 in
 
@@ -18,6 +17,7 @@ in
   imports = [
     ./modules/apps/kitty
     ./modules/apps/mpv
+    ./modules/apps/superfile
     ./modules/desktop
 
     ./modules/shell/btop
