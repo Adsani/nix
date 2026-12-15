@@ -28,5 +28,8 @@
     supportedFilesystems = [ "ntfs" "btrfs" ];
   };
 
+  systemd.settings.Manager = { DefaultTimeoutStopSec = "10sec"; };
+  systemd.user.settings.Manager = { DefaultTimeoutStopSec = "10sec"; };
+
   environment.systemPackages = with pkgs; [ efibootmgr btrfs-progs ];
 }

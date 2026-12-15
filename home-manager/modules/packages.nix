@@ -3,8 +3,6 @@
 {
   home.packages = with pkgs; [
     # TUI Apps
-    neovim
-    superfile
     btop
 
     # CLI Apps

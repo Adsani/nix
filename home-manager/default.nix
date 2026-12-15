@@ -6,7 +6,6 @@ let
   createSymlink = path: config.lib.file.mkOutOfStoreSymlink path;
   configs = {
     lazygit = "lazygit";
-    nvim = "neovim";
   };
 in
 
@@ -16,6 +15,7 @@ in
     config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/${settings.configPath}/${relPath}";
   imports = [
     ./modules/apps/kitty
+    ./modules/apps/lazyvim
     ./modules/apps/mpv
     ./modules/apps/superfile
     ./modules/desktop
