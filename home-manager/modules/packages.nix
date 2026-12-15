@@ -2,9 +2,6 @@
 
 {
   home.packages = with pkgs; [
-    # TUI Apps
-    btop
-
     # CLI Apps
     fd
     fzf

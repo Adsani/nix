@@ -4,7 +4,6 @@
   imports = [
     ./alias.nix
     ./abbreviations.nix
-    ./variables.nix
   ];
   programs.fish = {
     enable = true;

@@ -14,6 +14,7 @@ in
   _module.args.createSymlink = relPath:
     config.lib.file.mkOutOfStoreSymlink "${config.home.homeDirectory}/${settings.configPath}/${relPath}";
   imports = [
+    ./modules/apps/bitwarden
     ./modules/apps/kitty
     ./modules/apps/lazyvim
     ./modules/apps/mpv

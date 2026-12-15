@@ -5,3 +5,4 @@
 *.bak*
 # Material osc updater check, no need to track it
 /config/mpv/script-opts/material-osc-updater
+result
