@@ -1,0 +1,124 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "activateLinux": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "activateLinux",
+      "commit": "6c3c2207d2d0e0b97d630f79aaba4514c6ffcb46"
+    },
+    "audioInhibit": {
+      "repo": "https://github.com/insecure/dms-audio-inhibit",
+      "commit": "eefccb20299d8d79089d3d976ca1505ae16d3e27"
+    },
+    "calculator": {
+      "repo": "https://github.com/rochacbruno/DankCalculator",
+      "commit": "a27b80ad8c3dd42da11af83461674fb362817515"
+    },
+    "clipboardPlus": {
+      "repo": "https://github.com/Dadangdut33/dms-plugins",
+      "path": "ClipboardPlus",
+      "commit": "63fe6b87c497f1f7c2ea61432716817db1c5c3a4"
+    },
+    "commandRunner": {
+      "repo": "https://github.com/devnullvoid/dms-command-runner",
+      "commit": "ea59490eede60d7dc87697b670f1eccc6ad54593"
+    },
+    "converter": {
+      "repo": "https://github.com/viewerofall-labs/weather-viewer",
+      "path": "converter",
+      "commit": "1892857e462be9b830582d891e989a61fe194d75"
+    },
+    "dankActions": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankActions",
+      "commit": "a55bb40da2f70640600a520ea05eac9c3540f1af"
+    },
+    "dankKDEConnect": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankKDEConnect",
+      "commit": "a55bb40da2f70640600a520ea05eac9c3540f1af"
+    },
+    "dankNotepadModule": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankNotepadModule",
+      "commit": "a55bb40da2f70640600a520ea05eac9c3540f1af"
+    },
+    "dankTranslate": {
+      "repo": "https://github.com/alcxyz/DankTranslate",
+      "commit": "5f7d40b0902985c4990f3da24f373ba28a0e1895"
+    },
+    "depthscape": {
+      "repo": "https://github.com/Tz-slayer/depthscape",
+      "commit": "03b788bf54950dcc13d547baaedf628d02aa57ae"
+    },
+    "dmsconky": {
+      "repo": "https://github.com/suruibin/dms-conky",
+      "commit": "493e4d9191df0ef0c0e03fb7319d4ff19697f3f7"
+    },
+    "emojiLauncher": {
+      "repo": "https://github.com/devnullvoid/dms-emoji-launcher",
+      "commit": "fc385900e6df292f0a7e5bdda4e3e37169897d7c"
+    },
+    "emojiPicker": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "emojiPicker",
+      "commit": "6c3c2207d2d0e0b97d630f79aaba4514c6ffcb46"
+    },
+    "fullscreenPowerMenu": {
+      "repo": "https://github.com/JDKamalakar/DMS-Fullscreen_Power_Menu",
+      "commit": "3ec625d2e0105a063492249ef732a0ca91cf91b8"
+    },
+    "modernClock": {
+      "repo": "https://github.com/beefsizzle/ModernClockDMS",
+      "commit": "0d11d9fb560547a2589d59e456598f7c94847bae"
+    },
+    "niriDS": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "niriDS",
+      "commit": "6c3c2207d2d0e0b97d630f79aaba4514c6ffcb46"
+    },
+    "niriWindows": {
+      "repo": "https://github.com/rochacbruno/DankNiriWindows",
+      "commit": "411d5ee9f7707029f4c12c824ec3b24ca6756a0d"
+    },
+    "nixPackageRunner": {
+      "repo": "https://github.com/iahccc/NixPackageRunner",
+      "commit": "829ad93c15b7c0ec82a6d7483728029037442601"
+    },
+    "screenCaptureToolbar": {
+      "repo": "https://github.com/JDKamalakar/DMS-ScreenCapture_Toolbar",
+      "commit": "ee2050e6398bbd1a0fc56df9bbd0468944e87aec"
+    },
+    "simpleAudioControl": {
+      "repo": "https://github.com/Dadangdut33/dms-plugins",
+      "path": "SimpleAudioControl",
+      "commit": "63fe6b87c497f1f7c2ea61432716817db1c5c3a4"
+    },
+    "systemMonitorPlus": {
+      "repo": "https://github.com/Dadangdut33/dms-plugins",
+      "path": "SystemMonitorPlus",
+      "commit": "63fe6b87c497f1f7c2ea61432716817db1c5c3a4"
+    },
+    "takeABreak": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "takeABreak",
+      "commit": "6c3c2207d2d0e0b97d630f79aaba4514c6ffcb46"
+    },
+    "unifiedTaskbar": {
+      "repo": "https://github.com/jslandau/dms-unified-taskbar",
+      "commit": "76a7da58395fc6fa71141bae29f2a85e5475f16a"
+    },
+    "usbManager": {
+      "repo": "https://github.com/NordicsSys/dms-usb-manager",
+      "commit": "483d97c108314b1cf0c5df62141517e79636d937"
+    },
+    "wallpaperCarousel": {
+      "repo": "https://github.com/motor-dev/wallpaperCarousel",
+      "commit": "761ecd1b7f347beee9f17909f8334d987c935a1a"
+    },
+    "warpToggle": {
+      "repo": "https://github.com/ahmed-mekky/dms-warp-toggle",
+      "commit": "3bee1e952c626071167c4e0aedad6241f7f624e0"
+    }
+  }
+}

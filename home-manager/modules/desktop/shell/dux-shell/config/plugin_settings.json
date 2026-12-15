@@ -1,0 +1,150 @@
+{
+  "dankKDEConnect": {
+    "enabled": true,
+    "selectedDeviceId": "ae088ada4ddd4b2aa0a2a8512d862502"
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "="
+  },
+  "wallpaperCarousel": {
+    "enabled": true,
+    "expandSelected": "true",
+    "carouselMode": "infinite"
+  },
+  "emojiLauncher": {
+    "enabled": true
+  },
+  "activateLinux": {
+    "enabled": true
+  },
+  "emojiPicker": {
+    "enabled": true,
+    "defaultAction": "paste"
+  },
+  "screenCaptureToolbar": {
+    "enabled": true,
+    "captureMode": "interactive",
+    "mediaMode": "photo",
+    "isVideoMode": false
+  },
+  "fullscreenPowerMenu": {
+    "enabled": true
+  },
+  "niriDS": {
+    "enabled": true
+  },
+  "unifiedTaskbar": {
+    "enabled": true,
+    "compactMode": true,
+    "groupByApp": true
+  },
+  "niriWindows": {
+    "enabled": true
+  },
+  "systemMonitorPlus": {
+    "enabled": true
+  },
+  "clipboardPlus": {
+    "enabled": true,
+    "tabOrder": "clipboard,search,category,pinned,todo,emoji",
+    "tabOrderEnabled": "clipboard,search,category,pinned,todo,emoji"
+  },
+  "warpToggle": {
+    "enabled": true
+  },
+  "simpleAudioControl": {
+    "enabled": true
+  },
+  "dankActions": {
+    "enabled": true,
+    "variants": [
+      {
+        "icon": "power",
+        "displayText": "",
+        "displayCommand": "",
+        "clickCommand": "dms ipc call fullscreenPowerMenu toggle",
+        "middleClickCommand": "",
+        "rightClickCommand": "dms ipc call powermenu toggle",
+        "updateInterval": 0,
+        "showIcon": true,
+        "showText": true,
+        "visibilityCommand": "",
+        "visibilityInterval": 0,
+        "id": "variant_1793342956075",
+        "name": "Power Menu"
+      }
+    ]
+  },
+  "dankNotepadModule": {
+    "enabled": true
+  },
+  "usbManager": {
+    "enabled": true
+  },
+  "dankTranslate": {
+    "enabled": true
+  },
+  "modernClock": {
+    "enabled": true
+  },
+  "dmsconky": {
+    "enabled": true,
+    "particleSize": 8,
+    "particleCount": 150,
+    "particleOpacity": 1,
+    "musicPlayerPath": "/usr/local/bin/splayer",
+    "appSize": 80,
+    "widgetHeight": 522,
+    "widgetWidth": 298,
+    "addedApps": [
+      {
+        "exec": "steam",
+        "icon": "steam",
+        "name": "Steam"
+      },
+      {
+        "exec": "flatpak run --branch=stable --arch=x86_64 --command=freesmlauncher --file-forwarding org.freesmlauncher.FreesmLauncher @@u @@",
+        "icon": "org.freesmlauncher.FreesmLauncher",
+        "name": "Freesm Launcher"
+      }
+    ]
+  },
+  "nixPackageRunner": {
+    "enabled": true
+  },
+  "audioInhibit": {
+    "enabled": true
+  },
+  "takeABreak": {
+    "enabled": false
+  },
+  "animeCalendar": {
+    "enabled": true
+  },
+  "commandRunner": {
+    "enabled": true
+  },
+  "converter": {
+    "enabled": true
+  },
+  "depthscape": {
+    "enabled": false,
+    "lastOutputs": {
+      "eDP-1": {
+        "wallpaper": "/home/adsani/Pictures/walls/1919395cafe1bf1d8efea53e99189199bcabaac9.png",
+        "parametersKey": "d2m1:small:0.3000:0.0800",
+        "maskPath": "/home/adsani/.config/dms/plugins/depthscape/.data/cache/masks/2d3d723ec479ccc3968c54ac510ceae31e32f90464a81aea7ba608c96b6b8a26-afb6a5c28f3b6bf1-d2-i518-m1-t0.3000-f0.0800.png",
+        "bbox": [
+          0,
+          65,
+          1553,
+          955
+        ],
+        "width": 1554,
+        "height": 956,
+        "palettePath": "/home/adsani/.config/dms/plugins/depthscape/.data/cache/palettes/2d3d723ec479ccc3968c54ac510ceae31e32f90464a81aea7ba608c96b6b8a26-p2.json"
+      }
+    }
+  }
+}

@@ -1,5 +1,8 @@
 { inputs, pkgs, createSymlink, ... }:
 
+let
+  dotsPath = "home-manager/modules/desktop/shell/dux-shell/config";
+in
 {
   imports = [
     inputs.dux-shell.homeModules.dank-material-shell
@@ -33,6 +36,5 @@
   # A change from the settings gui wouldn't result a "read only" error
   # Plus it also version control it as well
   # basically a built in nix version of stow
-  xdg.configFile.dms.source =
-    createSymlink "config/dms";
+  xdg.configFile.dms.source = createSymlink "${dotsPath}";
 }

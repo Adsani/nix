@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ./shell/dux-shell.nix
+    ./shell/dux-shell
     ./wm/niri # or
     # ./wm/umbriel
     ./gtk.nix # Theming
