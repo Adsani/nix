@@ -2,19 +2,19 @@
 
 {
   imports = [
-    ./audio.nix
-    ./bluetooth.nix
+    ./desktop
+    ./hardware
+
     ./boot.nix
     ./fonts.nix
     ./gaming.nix
-    ./graphics-intel.nix
-    ./networking.nix
     ./nix.nix
     ./programs.nix
-    ./desktop
     ./security.nix
     ./virtualisation.nix
     ./users.nix
+
+    ./hermes.nix
   ];
 
   time.timeZone = settings.timeZone;
