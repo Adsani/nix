@@ -1,7 +1,9 @@
-{ pkgs, ... }:
+# The most important module oat no doubt, right?
 # A gaming essential need
 # From https://wiki.nixos.org/wiki/Gaming
 # Some launcher and proton are manage by flatpak (eg. Heroic and proton-cachyos via ProtonPlus)
+{ pkgs, ... }:
+
 {
   programs = {
     # Steam need `allowUnfree` set to true which declared at ./program.nix

@@ -2,18 +2,13 @@
 
 {
   imports = [
+    ./core
     ./desktop
+    ./gaming
     ./hardware
+    ./virtualization
 
-    ./boot.nix
-    ./fonts.nix
-    ./gaming.nix
-    ./nix.nix
-    ./programs.nix
-    ./security.nix
-    ./virtualisation.nix
-    ./users.nix
-
+    # Experimental learning, will omit in future
     ./hermes.nix
   ];
 

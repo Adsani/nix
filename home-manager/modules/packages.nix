@@ -11,6 +11,9 @@
     figlet
     tree
     rustup
+    scrcpy
+    qtscrcpy
+    android-tools
 
     # Others
     nil

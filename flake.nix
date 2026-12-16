@@ -24,9 +24,10 @@
       url = "github:brahmkshatriya/material-osc/";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    hermes-agent.url = "git+https://github.com/NousResearch/hermes-agent?ref=refs/pull/39965/head";
   };
 
-  outputs = inputs@{ self, nixpkgs, home-manager, ... }:
+  outputs = inputs@{ self, nixpkgs, home-manager, hermes-agent, ... }:
 
   let
     settings = import ./settings.nix;
@@ -44,6 +45,7 @@
             ];
           }
         )
+        hermes-agent.nixosModules.default
         ./hosts/Adsani-NixOS
         home-manager.nixosModules.home-manager {
           home-manager = {
